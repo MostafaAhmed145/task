@@ -1,0 +1,112 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+
+:root{
+    --mainPadding: 15px;
+
+    --mainColor: #6366f1;
+    --hoverColor: #4f46e5;
+
+    --bgColor: #eef2ff;
+
+    --formColor: white;
+
+    --borderColor: #c7d2fe;
+
+}
+
+form h2{
+    text-align: center;
+    padding: var(--mainPadding);
+}
+
+
+.container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--bgColor);
+    position: relative;
+
+}
+
+
+.container form{
+  
+    width: 70%;
+    background-color: var(--formColor);
+    /* border: 2px solid var(--borderColor); */
+    padding: calc(var(--mainPadding) + 5px );
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 8px;
+    box-shadow: -1px 1px 9px 0px rgba(43, 42, 42, 0.479);
+}
+
+
+.container form input{
+
+    width: 100%;
+    padding: var(--mainPadding);
+    border-radius: 8px;
+    border: 1px solid var(--borderColor);
+    outline: none;
+    
+}
+
+
+.container form input:focus{
+    
+    border: 1px solid var(--mainColor);
+}
+
+.container form button{
+    padding: var(--mainPadding);
+    text-align: center;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background-color: var(--mainColor);
+    cursor: pointer;
+    color: white;
+    text-transform: capitalize;
+}
+
+.container form button:hover{
+    background-color: var(--hoverColor);
+}
+
+.greeting-message{
+    position: absolute;
+    bottom: 20px;
+    /* left: 50%; */
+    margin: auto;
+    background-color: #40b4ae88;
+    border-radius: 8px;
+    color: white;
+    padding: var(--mainPadding);
+    text-align: center;
+    display: none;
+}
+
+@media screen and ( min-width : 651px ) and (max-width : 800px) {
+    .container form{
+        width: 80%;
+     }
+}
+
+@media screen and (max-width: 650px) {
+     .container form{
+        width: 95%;
+     }
+}
+
+
